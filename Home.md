@@ -22,33 +22,20 @@ Fetched 28 videos:
 | 14 | Jan Dubsky (Pure) - Mid-stack inlining. How to use it to make performance-critical APIs faster. | Mid-stack inlining. How to use it to make performa... | 2024-03-01 | [Watch](https://www.youtube.com/watch?v=gs0cz9u6aXY) |
 | 15 | Ondrej Sery (EyeTowers) - Building a Go-based Surveillance SaaS | Ondrej Sery (EyeTowers) - Building a Go-based Surv... | 2023-09-27 | [Watch](https://www.youtube.com/watch?v=DnZbvYQDCSE) |
 | 16 | Dmytro Kasianenko - Discover the Power of Profiling | Dmytro Kasianenko (Heureka) - Discover the Power o... | 2023-09-27 | [Watch](https://www.youtube.com/watch?v=iGbH7eDFgRc) |
-| 17 | gRPC vs REST comparison - Jakub Wosyka | Speaker: Jakub Wosyka, Betsys
-
-Present benchmarks ... | 2023-09-19 | [Watch](https://www.youtube.com/watch?v=wbRbCn4rOVo) |
-| 18 | The Dark Side of gRPC - Daniel Milde | Speaker: Daniel Milde, Outreach
-
-gRPC has been wit... | 2023-09-19 | [Watch](https://www.youtube.com/watch?v=d34NsTGgn2c) |
-| 19 | Kubebuilder: a framework for building Kubernetes APIs using Go - Martin Fryc | Speaker: Martin Fryc, SentinelOne
-
-Description: Ku... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=wejDjra3R8E) |
-| 20 | CI pipelines should be code, let's introduce Dagger Go SDK - Ladislav Prskavec | Speaker: Ladislav Prskavec
-
-Description: Dagger is... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=QsIjuA3UBg4) |
-| 21 | Managing Kubernetes manifests with Jsonnet - Daniel Milde | Speaker: Daniel Milde, Outreach
-
-Description: Mana... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=IzKJsiHFJGM) |
+| 17 | gRPC vs REST comparison - Jakub Wosyka | Speaker: Jakub Wosyka, Betsys, Present benchmarks ... | 2023-09-19 | [Watch](https://www.youtube.com/watch?v=wbRbCn4rOVo) |
+| 18 | The Dark Side of gRPC - Daniel Milde | Speaker: Daniel Milde, Outreach, gRPC has been wit... | 2023-09-19 | [Watch](https://www.youtube.com/watch?v=d34NsTGgn2c) |
+| 19 | Kubebuilder: a framework for building Kubernetes APIs using Go - Martin Fryc | Speaker: Martin Fryc, SentinelOne Description: Ku... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=wejDjra3R8E) |
+| 20 | CI pipelines should be code, let's introduce Dagger Go SDK - Ladislav Prskavec | Speaker: Ladislav Prskavec Description: Dagger is... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=QsIjuA3UBg4) |
+| 21 | Managing Kubernetes manifests with Jsonnet - Daniel Milde | Speaker: Daniel Milde, Outreach Description: Mana... | 2022-12-13 | [Watch](https://www.youtube.com/watch?v=IzKJsiHFJGM) |
 | 22 | Generating code with go generate - Daniel Milde | Speaker: Daniel Milde, Outreach
-
 Description: What... | 2022-07-25 | [Watch](https://www.youtube.com/watch?v=ClW_g1iDGi4) |
 | 23 | Adding policies to your Golang Apps with Open Policy Agent - Wojciech Barczyński | Speaker: Wojciech Barczyński, Spacelift
-
 Descripti... | 2022-07-25 | [Watch](https://www.youtube.com/watch?v=n_4eQB340t4) |
 | 24 | Low level Go - interfacing the OS - Vilibald Wanča | Speaker: Vilibald Wanča, Oracle OCI
 Description: E... | 2022-06-28 | [Watch](https://www.youtube.com/watch?v=Aqtzzz-zW2Y) |
 | 25 | Getting started with fuzzing - Ladislav Prskavec | Speaker: Ladislav Prskavec, Productboard
 Descripti... | 2022-06-28 | [Watch](https://www.youtube.com/watch?v=BF_RjhUzchE) |
 | 26 | Meet Go Generics - Tomáš Procházka | Speaker: Tomáš Procházka, Dataddo
-
 Description: Fi... | 2022-06-28 | [Watch](https://www.youtube.com/watch?v=8jRfsI87SvI) |
 | 27 | Golang Prague Meetup #6 with Jon Calhoun - Learning Go | In the Golang Prague Meetup #6 we focused on the p... | 2021-06-24 | [Watch](https://www.youtube.com/watch?v=Mh352-UNRQo) |
 | 28 | Golang Prague Meetup #5 with Bill Kennedy - Go Module Engineering Decisions | In this talk Bill describes what happens when you ... | 2021-03-26 | [Watch](https://www.youtube.com/watch?v=m8lgcXv2lhI) |
