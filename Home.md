@@ -18,9 +18,7 @@ Fetched 28 videos:
 | 10 | Felix Geisendörfer (Datadog) - How to Win Frames and Influence Pointers | Go’s execution tracer (aka go tool trace) has suff... | 2024-06-23 | [Watch](https://www.youtube.com/watch?v=aZioivDyo-E) |
 | 11 | Jan Wozniak (Kedify) - Refactoring Open Source Project: KEDA Scaler Parser | KEDA, or Kubernetes Event-Driven Autoscaling, is a... | 2024-06-17 | [Watch](https://www.youtube.com/watch?v=CQtRUczzVw4) |
 | 12 | Tomáš Karela Procházka (Dataddo) - Implementing SSH Server in Go | Have you ever needed to implement an SSH server in... | 2024-06-16 | [Watch](https://www.youtube.com/watch?v=Ystvjw8xP1A) |
-| 13 | Miroslav Koukal (Pure) - Go and SQLc | Go and SQLc
-
-sqlc generates fully type-safe idioma... | 2024-03-01 | [Watch](https://www.youtube.com/watch?v=abxJxXpJtUc) |
+| 13 | Miroslav Koukal (Pure) - Go and SQLc | Go and SQLc - sqlc generates fully type-safe idioma... | 2024-03-01 | [Watch](https://www.youtube.com/watch?v=abxJxXpJtUc) |
 | 14 | Jan Dubsky (Pure) - Mid-stack inlining. How to use it to make performance-critical APIs faster. | Mid-stack inlining. How to use it to make performa... | 2024-03-01 | [Watch](https://www.youtube.com/watch?v=gs0cz9u6aXY) |
 | 15 | Ondrej Sery (EyeTowers) - Building a Go-based Surveillance SaaS | Ondrej Sery (EyeTowers) - Building a Go-based Surv... | 2023-09-27 | [Watch](https://www.youtube.com/watch?v=DnZbvYQDCSE) |
 | 16 | Dmytro Kasianenko - Discover the Power of Profiling | Dmytro Kasianenko (Heureka) - Discover the Power o... | 2023-09-27 | [Watch](https://www.youtube.com/watch?v=iGbH7eDFgRc) |
